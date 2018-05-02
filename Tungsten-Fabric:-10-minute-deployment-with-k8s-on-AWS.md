@@ -19,9 +19,9 @@ Just click on this button to create the stack:
 
 1. Click Next. Give a name to the stack.
 2. Set the AnsibleDeployerCommit to this (known to be stable) value: ceb29b0b2eb0f63409cf6098176258d793b84736
-3. Set the AnsibleDeployerConfigURL to this URL: https://s3.eu-west-2.amazonaws.com/contrail-templates/aws-k8s-config.yaml
+3. Leave the AnsibleDeployerConfigURL to the default value, unless you want to change things like the topology, role distribution, container version, etc.
 4. Leave the AnsibleOrchestrator at its default value (kubernetes).
-5. Set InstallContrail to Yes.
+5. Set InstallTungstenFabric to Yes.
 6. Remember - or - change the InstallPassword.
 7. InstanceType: set it to t2.medium. This will only affect the ansible VM because the configuration referred by the AnsibleDeployerConfigURL already specifies the instance_type of all the other VMs.
 8. Leave the SubnetCIDR and VpcCIDR at their default values. Click Next. Again, Click Next.
@@ -33,12 +33,12 @@ This will trigger the creation, among other things, of one instance that runs th
 
 ## Accessing the cluster:
 
-First, you need to SSH the Ansible host with user root and password contrail123 (or whatever password you set).
+First, you need to SSH the Ansible host with user root and password tungsten123 (or whatever password you set).
 
-Next:
+After you have connected to the Ansible host, you can connect from there to the controller or compute nodes:
 
 ```
-ssh centos@<ip>   # <ip> can be the public IP or the private IP of the VM, both work
+ssh centos@<ip>   # <ip> can be the public IP or the private IP of the controller/compute VM, both work
 sudo -s
 ```
 

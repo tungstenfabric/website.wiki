@@ -23,9 +23,8 @@ Just click on this button to create the stack:
 4. Leave the AnsibleOrchestrator at its default value (kubernetes).
 5. Set InstallTungstenFabric to Yes.
 6. Remember - or - change the InstallPassword.
-7. InstanceType: leave it to default t2.medium. This will only affect the ansible VM because the configuration referred by the AnsibleDeployerConfigURL already specifies the instance_type of all the other VMs.
-8. Leave the SubnetCIDR and VpcCIDR at their default values. Click Next. Again, Click Next.
-9. Check "I acknowledge that AWS CloudFormation might create IAM resources". Click Create.
+7. Leave other fields at their default value. Click Next. Again, Click Next.
+8. Check "I acknowledge that AWS CloudFormation might create IAM resources". Click Create.
 
 This will trigger the creation, among other things, of one instance that runs the Ansible host. In turn, the Ansible host will create the cluster:
 

@@ -30,7 +30,7 @@ This will trigger the creation, among other things, of one instance that runs th
 
 *IMPORTANT*: If you don’t want to spend a fortune, when you are done with the lab make sure you manually delete the 3 cluster VMs, then delete the stack, and verify no instances run and no volumes are left either.
 
-##Accessing the cluster:
+## Accessing the cluster:
 
 First, you need to SSH the Ansible host with user root and password tungsten123 (or whatever password you set).
 

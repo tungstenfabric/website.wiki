@@ -46,6 +46,29 @@ sudo -s
 https://<controller-public-ip>:8143      admin / contrail123
 ```
 
+*Accessing the Kubernetes dashboard:
+
+On the controller:
+
+```
+kubectl get pods -n kube-system -o wide | grep dashboard
+```
+
+Check the IP column. It tells you the private IP address of the compute node where the dashboard POD is running. You need to find out the associated public IP address (it is left to you as an exercise). Once you know it, you can connect to the URL:
+
+```
+https://<public-ip>:8443
+```
+
+Select the token option. Where can you get the token from? There is one on the controller’s file /root/k8s_dashboard_token.txt , but it only allows to visualize. If you want read-write access do the following:
+
+```
+kubectl get secret -n contrail | grep kubemanager
+kubectl describe secret <name> -n contrail | grep "token:" | awk '{print $2}'
+```
+
+Take your time to browse the dashboard. During the next exercises, you can choose to do some tasks on the web instead of (or in addition to) the CLI.
+
 ## Appendix: IAM Users
 
 If, instead of using a root account, you are signing with an IAM user, you need to grant additional privileges for the user.

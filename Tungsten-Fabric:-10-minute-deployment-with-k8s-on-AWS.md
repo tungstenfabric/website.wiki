@@ -42,7 +42,9 @@ sudo -s
 ```
 *Accessing the Contrail webUI*:
 
+```
 https://<controller-public-ip>:8143      admin / contrail123
+```
 
 ## Appendix: IAM Users
 
@@ -54,6 +56,7 @@ If, instead of using a root account, you are signing with an IAM user, you need 
 - At the right bottom, click Add inline policy.
 - Go to the JSON tab, and replace the content with the following policy:
 
+```
 {
     "Version": "2012-10-17",
     "Statement": [
@@ -74,5 +77,6 @@ If, instead of using a root account, you are signing with an IAM user, you need 
         }
     ]
 }
+```
 
 - Review policy. Add policy name. Create policy.

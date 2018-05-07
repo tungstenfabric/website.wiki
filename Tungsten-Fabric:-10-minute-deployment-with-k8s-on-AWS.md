@@ -40,6 +40,9 @@ After you have connected to the Ansible host, you can connect from there to the 
 ssh centos@<ip>   # <ip> can be the public IP or the private IP of the controller/compute VM, both work
 sudo -s
 ```
+*Accessing the Contrail webUI*:
+
+https://<controller-public-ip>:8143      admin / contrail123
 
 ## Appendix: IAM Users
 

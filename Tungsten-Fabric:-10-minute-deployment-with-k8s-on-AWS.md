@@ -18,7 +18,7 @@ Just click on this button to create the stack:
 <a href="https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=tungstenfabric-k8s&amp;templateURL=https://s3.eu-west-2.amazonaws.com/tungstenfabric-templates/template-tf-aws-k8s.yaml" target="_blank"><img alt="Launch Stack" src="https://cdn.rawgit.com/buildkite/cloudformation-launch-stack-button-svg/master/launch-stack.svg"></a>
 
 1. Click Next. Give a name to the stack.
-2. Set the AnsibleDeployerCommit to this (known to be stable) value: ceb29b0b2eb0f63409cf6098176258d793b84736
+2. Leave AnsibleDeployerCommit to this to the default value (master).
 3. Leave the AnsibleDeployerConfigURL to the default value, unless you want to change things like the topology, role distribution, container version, etc.
 4. Leave the AnsibleOrchestrator at its default value (kubernetes).
 5. Set InstallTungstenFabric to Yes.
